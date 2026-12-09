@@ -4,12 +4,13 @@
     <strong>Mechatronics Engineering Student</strong><br />
     <a href="https://hust.edu.vn/">Hanoi University of Science and Technology</a>
   </p>
-  <p>Robotics &middot; Embedded Systems &middot; Mechanical Design</p>
 </div>
 
 ## About Me
 
-I am a Mechatronics Engineering student interested in robotics, embedded systems, and industrial automation. I enjoy integrating mechanical design, electronics, and software to develop practical engineering solutions.
+I am a Mechatronics Engineering student with a strong interest in robotics and embedded systems, particularly mobile robots, SLAM, autonomous navigation, and robotic manipulators.
+
+I enjoy integrating mechanical design, electronics, and software to develop practical robotic systems. I value independent problem-solving, hands-on experimentation, and continuous learning.
 
 ## Connect with me:
 
@@ -35,9 +36,3 @@ SOLIDWORKS &nbsp;&middot;&nbsp; <img src="assets/icons/autocad.svg" alt="AutoCAD
 
 **Development Environment**  
 <img src="assets/icons/ubuntu.svg" alt="Ubuntu" width="16" height="16" align="absmiddle" /> Linux (Ubuntu) &nbsp;&middot;&nbsp; <img src="assets/icons/qt.svg" alt="Qt" width="16" height="16" align="absmiddle" /> Qt 6 / Qt Creator &nbsp;&middot;&nbsp; <img src="assets/icons/git.svg" alt="Git" width="16" height="16" align="absmiddle" /> Git &amp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/icons/github-light.svg" /><img src="assets/icons/github-light.svg" alt="GitHub" width="16" height="16" align="absmiddle" /></picture> GitHub &nbsp;&middot;&nbsp; <img src="assets/icons/vscode.svg" alt="Visual Studio Code" width="16" height="16" align="absmiddle" /> Visual Studio Code &nbsp;&middot;&nbsp; <img src="assets/icons/cmake.svg" alt="CMake" width="16" height="16" align="absmiddle" /> CMake
-
-<sub>AI-assisted development: Orca &middot; OpenAI Codex &middot; Antigravity</sub>
-
-## Current Interests
-
-Autonomous Robotics · Embedded Software · Industrial Automation · Intelligent Systems
