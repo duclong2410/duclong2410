@@ -1,6 +1,6 @@
 # Third-Party Icon Attributions
 
-All technology logos stored in `assets/icons/` are sourced from open-source icon libraries for factual identification of tools and platforms used in engineering coursework and projects. All product names, logos, and trademarks remain the property of their respective owners.
+All technology and contact logos stored in `assets/icons/` are sourced from open-source icon libraries for factual identification of tools, platforms, and contact channels. All product names, logos, and trademarks remain the property of their respective owners.
 
 ## Devicon (MIT License)
 
@@ -13,6 +13,7 @@ Source: [devicons/devicon](https://github.com/devicons/devicon) — licensed und
 - `gazebo.svg` (`icons/gazebo/gazebo-original.svg`)
 - `git.svg` (`icons/git/git-original.svg`)
 - `github-light.svg`, `github-dark.svg` (`icons/github/github-original.svg`, light/dark theme color variants)
+- `linkedin.svg` (`icons/linkedin/linkedin-original.svg`)
 - `matlab.svg` (`icons/matlab/matlab-original.svg`)
 - `python.svg` (`icons/python/python-original.svg`)
 - `qt.svg` (`icons/qt/qt-original.svg`)
@@ -24,5 +25,6 @@ Source: [devicons/devicon](https://github.com/devicons/devicon) — licensed und
 Source: [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) — licensed under [CC0 1.0 Universal](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). Official brand hex fills from Simple Icons metadata were applied so each icon remains readable in both Light Mode and Dark Mode.
 
 - `autocad.svg` (`icons/autocad.svg`, fill `#E51050`)
+- `gmail.svg` (`icons/gmail.svg`, fill `#EA4335`)
 - `proteus.svg` (`icons/proteus.svg`, fill `#1C79B3`)
 - `ubuntu.svg` (`icons/ubuntu.svg`, fill `#E95420`)

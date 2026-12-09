@@ -11,22 +11,11 @@
 
 I am a Mechatronics Engineering student interested in robotics, embedded systems, and industrial automation. I enjoy integrating mechanical design, electronics, and software to develop practical engineering solutions.
 
-## Featured Projects
+## Connect with me:
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tranduclong24102005-dot/Obstacle-Avoidance-Robot-Arduino-Qt">Obstacle Avoidance Robot</a></h3>
-      <p>A dual-mode mobile robot with autonomous obstacle avoidance, embedded motion control, and a Qt desktop application.</p>
-      <p><code>Arduino</code> &middot; <code>C++</code> &middot; <code>Qt 6</code> &middot; <code>Serial Communication</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tranduclong24102005-dot/NTC-Temperature-Monitoring-Arduino-LM358">NTC Temperature Monitoring</a></h3>
-      <p>An embedded temperature measurement system with analog signal conditioning, digital filtering, and sensor calibration.</p>
-      <p><code>Arduino</code> &middot; <code>LM358</code> &middot; <code>Python</code> &middot; <code>Signal Processing</code></p>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <a href="https://www.linkedin.com/in/tranduclong2410/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" width="32" height="32" align="absmiddle" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:tranduclong24102005@gmail.com"><img src="assets/icons/gmail.svg" alt="Gmail" width="32" height="32" align="absmiddle" /></a>
+</p>
 
 ## Technical Skills
 
@@ -52,12 +41,3 @@ SOLIDWORKS &nbsp;&middot;&nbsp; <img src="assets/icons/autocad.svg" alt="AutoCAD
 ## Current Interests
 
 Autonomous Robotics · Embedded Software · Industrial Automation · Intelligent Systems
-
----
-
-<p align="center">
-  <strong>Contact:</strong>
-  <a href="mailto:tranduclong24102005@gmail.com">tranduclong24102005@gmail.com</a>
-  &nbsp;&middot;&nbsp;
-  Facebook: <a href="https://www.facebook.com/tran.uc.long.476095">tranduclong</a>
-</p>
